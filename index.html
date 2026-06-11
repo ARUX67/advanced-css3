@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ NAV ═══════════════════ -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <div class="nav__logo">AR<span>.dev</span></div>
+
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          🌙
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#about"      onclick="closeMobile()">About</a>
+      <a href="#projects"   onclick="closeMobile()">Projects</a>
+      <a href="#experience" onclick="closeMobile()">Experience</a>
+      <a href="#contact"    onclick="closeMobile()">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero container" id="home">
+
+    <div class="hero__copy reveal">
+      <p class="hero__eyebrow">Full-Stack Developer</p>
+      <h1 class="hero__name">
+        ARUN<br>
+      </h1>
+      <p class="hero__tagline">
+        I build <strong>fast, thoughtful digital products</strong> — from distributed APIs to pixel-precise UIs.
+      </p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View Projects →</a>
+        <a href="#contact"  class="btn btn--ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero__visual reveal">
+      <div class="terminal">
+        <div class="terminal__bar">
+          <div class="terminal__dot terminal__dot--red"></div>
+          <div class="terminal__dot terminal__dot--yellow"></div>
+          <div class="terminal__dot terminal__dot--green"></div>
+          <span class="terminal__title">arun@macbook ~ zsh</span>
+        </div>
+        <div class="terminal__body">
+          <div><span class="t-prompt">❯</span> <span class="t-cmd">cat about.json</span></div>
+          <div class="t-muted">{</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-str">"ARUN"</span>,</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-str">"Full-Stack Engineer"</span>,</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"yoe"</span>: <span class="t-num">7</span>,</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"stack"</span>: [<span class="t-str">"TypeScript"</span>, <span class="t-str">"React"</span>, <span class="t-str">"Go"</span>],</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"open_to"</span>: <span class="t-str">"new opportunities"</span>,</div>
+          <div>&nbsp;&nbsp;<span class="t-key">"location"</span>: <span class="t-str">"San Francisco, CA"</span></div>
+          <div class="t-muted">}</div>
+          <br>
+          <div><span class="t-prompt">❯</span> <span class="t-cmd">npm run portfolio</span></div>
+          <div class="t-output">✓ Compiled successfully in 42ms</div>
+          <div class="t-output">✓ Ready on <span class="t-str">http://localhost:3000</span></div>
+          <br>
+          <div><span class="t-prompt">❯</span> <span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <p class="scroll-hint">Scroll to explore</p>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+
+        <div class="about__body reveal">
+          <p class="section-label">About</p>
+          <h2 class="section-title">Crafting code that lasts</h2>
+          <p>I'm a full-stack engineer with 2 years building production systems at scale. I care about the intersection of clean architecture and interfaces people actually enjoy using.</p>
+          <p>Before going independent, I led infrastructure at two Series B startups and shipped features to over 10 million users. I'm equally comfortable in a system design whiteboard session and a CSS grid rabbit hole.</p>
+          <p>Outside work: open-source contributor, occasional technical writer, and an obsessive about coffee-to-commit ratios.</p>
+
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num">2+</span>
+              <span class="stat__label">Years exp.</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">42</span>
+              <span class="stat__label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">1k</span>
+              <span class="stat__label">GitHub stars</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-panel reveal">
+          <div class="skills-group">
+            <p class="skills-group__title">Core Technologies</p>
+            <div class="skills-chips">
+              <span class="chip">TypeScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Next.js</span>
+              <span class="chip">Go</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">Redis</span>
+              <span class="chip">GraphQL</span>
+              <span class="chip">Kubernetes</span>
+            </div>
+          </div>
+
+          <div class="skills-group" style="margin-top: var(--sp-6);">
+            <p class="skills-group__title">Proficiency</p>
+            <div class="skill-bar-list">
+              <div class="skill-bar">
+                <div class="skill-bar__head"><span>Frontend (React/TS)</span><span>95%</span></div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" style="width: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__head"><span>Backend (Go/Node)</span><span>88%</span></div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" style="width: 88%; animation-delay: 0.1s"></div>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__head"><span>DevOps / Infra</span><span>78%</span></div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" style="width: 78%; animation-delay: 0.2s"></div>
+                </div>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar__head"><span>System Design</span><span>90%</span></div>
+                <div class="skill-bar__track">
+                  <div class="skill-bar__fill" style="width: 90%; animation-delay: 0.3s"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PROJECTS (BENTO) ═══════════════════ -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="projects__header reveal">
+        <div>
+          <p class="section-label">Work</p>
+          <h2 class="section-title">Selected Projects</h2>
+        </div>
+        <a href="#" class="btn btn--ghost">All Projects →</a>
+      </div>
+
+      <div class="bento">
+
+        <div class="bento-card bento-card--1 reveal">
+          <div class="bento-card__meta">
+            <span class="bento-card__type">Featured · Open Source</span>
+            <span class="bento-card__year">2024</span>
+          </div>
+          <h3 class="bento-card__title">Flux — Real-time Collaboration Engine</h3>
+          <p class="bento-card__desc">A CRDT-based collaborative editing library for the web. Handles conflict resolution for concurrent document edits across 100k+ concurrent users. Powers three commercial products in production.</p>
+          <div class="bento-card__footer">
+            <div class="bento-card__tags">
+              <span class="chip">TypeScript</span>
+              <span class="chip">CRDT</span>
+              <span class="chip">WebSocket</span>
+              <span class="chip">Redis</span>
+            </div>
+            <a href="#" class="bento-card__link">Case study →</a>
+          </div>
+        </div>
+
+        <div class="bento-card bento-card--2 reveal">
+          <div class="bento-card__meta">
+            <span class="bento-card__type">SaaS Product</span>
+            <span class="bento-card__year">2023</span>
+          </div>
+          <h3 class="bento-card__title">Meridian Analytics Dashboard</h3>
+          <p class="bento-card__desc">Full-stack analytics platform processing 50M events/day with sub-200ms query latency.</p>
+          <div class="bento-card__footer">
+            <div class="bento-card__tags">
+              <span class="chip">React</span>
+              <span class="chip">Go</span>
+              <span class="chip">ClickHouse</span>
+            </div>
+            <a href="#" class="bento-card__link">View →</a>
+          </div>
+        </div>
+
+        <div class="bento-card bento-card--3 reveal">
+          <div class="bento-card__meta">
+            <span class="bento-card__type">CLI Tool</span>
+            <span class="bento-card__year">2023</span>
+          </div>
+          <h3 class="bento-card__title">driftctl</h3>
+          <p class="bento-card__desc">Infrastructure drift detection CLI. 2.4k GitHub stars.</p>
+          <div class="bento-card__footer">
+            <div class="bento-card__tags">
+              <span class="chip">Go</span>
+              <span class="chip">Terraform</span>
+            </div>
+            <a href="#" class="bento-card__link">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="bento-card bento-card--4 reveal">
+          <div class="bento-card__meta">
+            <span class="bento-card__type">Mobile App</span>
+            <span class="bento-card__year">2022</span>
+          </div>
+          <h3 class="bento-card__title">Tempo Focus Timer</h3>
+          <p class="bento-card__desc">Pomodoro-based focus app with offline sync. 40k downloads.</p>
+          <div class="bento-card__footer">
+            <div class="bento-card__tags">
+              <span class="chip">React Native</span>
+              <span class="chip">SQLite</span>
+            </div>
+            <a href="#" class="bento-card__link">App Store →</a>
+          </div>
+        </div>
+
+        <div class="bento-card bento-card--5 reveal">
+          <div class="bento-card__meta">
+            <span class="bento-card__type">API Design</span>
+            <span class="bento-card__year">2022</span>
+          </div>
+          <h3 class="bento-card__title">Cerberus Auth Gateway</h3>
+          <p class="bento-card__desc">Multi-tenant OAuth 2.0 + OIDC gateway. Zero-downtime deploys.</p>
+          <div class="bento-card__footer">
+            <div class="bento-card__tags">
+              <span class="chip">Go</span>
+              <span class="chip">JWT</span>
+            </div>
+            <a href="#" class="bento-card__link">Docs →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="experience__grid">
+
+        <div class="experience__sticky reveal">
+          <p class="section-label">Career</p>
+          <h2 class="section-title">Where I've worked</h2>
+          <p style="color: var(--text-muted); font-size: var(--text-sm); line-height: 1.7; margin-top: var(--sp-4);">Seven years across early-stage startups and mid-size product companies, always as the person equally trusted by engineering leads and product managers.</p>
+          <a href="#" class="btn btn--ghost" style="margin-top: var(--sp-6);">Download CV →</a>
+        </div>
+
+        <div class="timeline reveal">
+
+          <div class="timeline-item">
+            <div class="timeline-item__dot"></div>
+            <p class="timeline-item__period">2022 — Present</p>
+            <h3 class="timeline-item__role">Senior Software Engineer</h3>
+            <p class="timeline-item__company">Vercel — San Francisco, CA</p>
+            <ul class="timeline-item__bullets">
+              <li>Led the Edge Runtime initiative, reducing cold-start latency by 62%.</li>
+              <li>Designed and shipped the Analytics SDK used by 18k+ projects.</li>
+              <li>Mentored 4 engineers from mid-level to senior.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-item__dot"></div>
+            <p class="timeline-item__period">2020 — 2022</p>
+            <h3 class="timeline-item__role">Full-Stack Engineer</h3>
+            <p class="timeline-item__company">Linear — Remote</p>
+            <ul class="timeline-item__bullets">
+              <li>Built the real-time sync engine now handling 4M issues/day.</li>
+              <li>Architected the public API (GraphQL + REST), used by 800+ integrations.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-item__dot"></div>
+            <p class="timeline-item__period">2017 — 2020</p>
+            <h3 class="timeline-item__role">Software Engineer</h3>
+            <p class="timeline-item__company">Stripe — San Francisco, CA</p>
+            <ul class="timeline-item__bullets">
+              <li>Maintained payment processing pipelines handling $2B+ daily volume.</li>
+              <li>Led migration of legacy Ruby monolith to service-oriented Go.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT ═══════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__inner reveal">
+        <p class="section-label" style="justify-content: center;">Contact</p>
+        <h2 class="contact__title">Let's build something<br><em style="font-style:italic; color:var(--accent);">together.</em></h2>
+        <p class="contact__sub">Open to senior IC and staff-level roles, technical advisory, and interesting freelance projects.</p>
+        <div class="contact__links">
+          <a href="mailto:arun@example.dev" class="social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+           @arunkumararuna980@gmail.com
+          </a>
+          <a href="#" class="social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            GitHub
+          </a>
+          <a href="#" class="social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="#" class="social-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M4 20 20 4"/></svg>
+            Twitter / X
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__copy">© 2026 ARUN. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════ JS ═══════════════════ -->
+  <script>
+    // ─── Theme toggle ───────────────────────────
+    const html   = document.documentElement;
+    const toggle = document.getElementById('themeToggle');
+    const saved  = localStorage.getItem('theme') || 'dark';
+    html.setAttribute('data-theme', saved);
+    toggle.textContent = saved === 'dark' ? '☀️' : '🌙';
+
+    toggle.addEventListener('click', () => {
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      toggle.textContent = next === 'dark' ? '☀️' : '🌙';
+      localStorage.setItem('theme', next);
+    });
+
+    // ─── Mobile menu ────────────────────────────
+    const hamburger  = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+
+    function closeMobile() {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    }
+
+    // ─── Scroll reveal ──────────────────────────
+    const reveals = document.querySelectorAll('.reveal');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          // Stagger siblings slightly
+          const delay = Array.from(entry.target.parentElement.children)
+            .filter(c => c.classList.contains('reveal'))
+            .indexOf(entry.target) * 80;
+          setTimeout(() => entry.target.classList.add('visible'), delay);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    reveals.forEach(el => observer.observe(el));
+
+    // ─── Active nav highlight ───────────────────
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav__links a');
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.style.color = '';
+            if (link.getAttribute('href') === '#' + entry.target.id) {
+              link.style.color = 'var(--accent)';
+            }
+          });
+        }
+      });
+    }, { threshold: 0.4 });
+
+    sections.forEach(s => sectionObserver.observe(s));
+  </script>
+
+</body>
+</html>
